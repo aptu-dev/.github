@@ -5,6 +5,7 @@
 </p>
 
 <p align="center">
+  <a href="https://aptu.dev">aptu.dev</a> ·
   <a href="https://github.com/aptu-dev/aptu/issues/new/choose">Report an issue</a>
 </p>
 
