@@ -9,25 +9,6 @@
   "timezone": "UTC",
   "packageRules": [
     {
-      "matchManagers": [
-        "github-actions"
-      ],
-      "matchDepNames": [
-        "clouatre-labs/aptu",
-        "clouatre-labs/aptu-github-app"
-      ],
-      "schedule": [],
-      "matchUpdateTypes": [
-        "major",
-        "minor",
-        "patch",
-        "digest",
-        "pin"
-      ],
-      "minimumReleaseAge": null,
-      "automerge": true
-    },
-    {
       "groupName": "non-major",
       "matchUpdateTypes": [
         "patch",
