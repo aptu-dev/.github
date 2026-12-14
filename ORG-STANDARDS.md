@@ -12,7 +12,7 @@ without per-repo configuration. This org maintains two layers:
 
 ### Universal baseline (org ruleset)
 
-The org ruleset named `Main Branch Protection` (created this slice) applies to
+The org ruleset named `Main Branch Protection` applies to
 all repositories and targets the `main` branch. It runs in **evaluate**
 enforcement, meaning violations are reported in ruleset insights but not
 blocked, while the rollout is verified.
@@ -81,11 +81,15 @@ org follow one convention:
 CI runs on the `oci-arm` self-hosted ARM64 runner group for private
 repositories; public repositories must use GitHub-hosted runners
 (`ubuntu-26.04-arm`) — never self-hosted runners on public repos, since
-fork PRs can execute arbitrary code on the host. Shared golden workflows
-(runner-watchdog, security-lint) live in this repo under
-`.github/workflows/` and are called by fleet repos via stub-only callers
-pinned to a full commit SHA (weekly cron, workflow_dispatch, minimal
-permissions). Methodology: clouatre-labs/.github `docs/golden-workflows.md`.
+fork PRs can execute arbitrary code on the host.
+
+Note: this repo's `.github/workflows/` contains only
+`apply-org-rulesets.yml` and `apply-org-settings.yml`. There are no
+shared golden workflows here; the sole fleet repo (`aptu-dev/aptu`)
+carries its own inline `ci.yml` and `security-lint.yml` workflows. For
+the shared golden workflow pattern (runner-watchdog, security-lint as
+reusable callers pinned to a full commit SHA), see the external
+reference: clouatre-labs/.github `docs/golden-workflows.md`.
 
 ## Changing these standards
 
