@@ -72,11 +72,6 @@ MAIN_BRANCH_PAYLOAD='{
     },
     {
       "actor_type": "Integration",
-      "actor_id": 4134521,
-      "bypass_mode": "always"
-    },
-    {
-      "actor_type": "Integration",
       "actor_id": 1861,
       "bypass_mode": "exempt"
     }
