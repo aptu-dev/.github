@@ -12,6 +12,10 @@ Thank you for considering contributing to our projects!
 6. **Keep PRs focused** - One logical change per PR (aim for 100-300 lines)
 7. **Document your changes** - Update README/docs if needed
 
+## Issue and PR Templates
+
+Templates live only in [aptu-dev/.github](https://github.com/aptu-dev/.github) and every repository inherits them: issue templates in `.github/ISSUE_TEMPLATE/` (GitHub does not inherit them from a root `ISSUE_TEMPLATE/`) and `PULL_REQUEST_TEMPLATE.md`. GitHub fills them in when you open an issue or pull request in the browser. From the command line, read them with `gh repo view --json issueTemplates,pullRequestTemplates`, because `--body` and `--body-file` apply no template. Keep no per-repo copies: a valid template or `config.yml` in a repo's own `.github/ISSUE_TEMPLATE/` turns off every org issue template there.
+
 ## Commit Signing and Merge Strategy
 
 All repositories in this organization enforce signed commits via
